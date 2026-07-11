@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>PDF Sentence Navigator</title>
+
+    <link rel="stylesheet" href="./src/shared/style/global.css" />
+    <link rel="stylesheet" href="./src/features/pdf-navigator/css/style.css" />
+
+    <script type="module" src="./src/shared/libs/pdf.min.js"></script>
+    <script type="module" src="./main.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="controls">
+        <input type="file" id="file-input" accept=".pdf" />
+      </div>
+      <div id="text-render-area" style="display: none"></div>
+    </div>
+
+    <div id="choice-modal" class="modal-overlay">
+      <div class="modal-content">
+        <h3>როგორ გსურთ PDF-ის ნახვა?</h3>
+        <div class="modal-buttons">
+          <button id="btn-navigate" class="btn-primary">
+            დაყავი წინადადებებად
+          </button>
+          <button id="btn-native" class="btn-secondary">ორიგინალი PDF</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
